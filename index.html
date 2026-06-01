@@ -8,12 +8,26 @@
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
     <link rel="stylesheet" href="style.css">
     <title>Meu portfólio</title>
+    <style>
+        .img-error-fallback {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background-color: #f0f0f0;
+            color: #6E859F;
+            font-size: 0.9rem;
+            text-align: center;
+            min-height: 150px;
+            padding: 1rem;
+            border-radius: 4px;
+        }
+    </style>
 </head>
 
 <body>
     <header class="container text-center">
         <img src="img/avatar-perfil.png" alt="avatar da Fernanda" class="rounded-circle" width="150" height="150"
-            srcset="">
+            onerror="this.onerror=null;this.style.display='none';var el=document.createElement('div');el.className='img-error-fallback rounded-circle';el.style.width='150px';el.style.height='150px';el.textContent='Imagem indisponível';this.parentNode.insertBefore(el,this);">
         <p class="lead">Eu sou Fernanda_</p>
         <h1>Eu ensino Programação</h1>
         <p>Sou Engenheira de Computação e Pedagoga. Ensino pensamento computacional para estudantes do Ensino
@@ -33,7 +47,8 @@
             <!-- Projeto 1 -->
             <div class="col-md-4">
                 <div class="card">
-                    <img src="img/projeto-1.png" class="card-img-top" alt="Imagem do projeto de biblioteca virtual">
+                    <img src="img/projeto-1.png" class="card-img-top" alt="Imagem do projeto Minha Biblioteca"
+                        onerror="this.onerror=null;this.style.display='none';var el=document.createElement('div');el.className='img-error-fallback card-img-top';el.textContent='Imagem indisponível';this.parentNode.insertBefore(el,this);">
                     <div class="card-body">
                         <h5 class="card-title">Minha Biblioteca: Uma Webpage Personalizada</h5>
                         <p class="card-text">Este projeto é uma página web que apresenta uma lista dos meus livros
@@ -49,7 +64,8 @@
             <!-- Projeto 2 -->
             <div class="col-md-4">
                 <div class="card">
-                    <img src="img/projeto-2.png" class="card-img-top" alt="Imagem do projeto de biblioteca virtual">
+                    <img src="img/projeto-2.png" class="card-img-top" alt="Imagem do projeto Decidindo o Futuro"
+                        onerror="this.onerror=null;this.style.display='none';var el=document.createElement('div');el.className='img-error-fallback card-img-top';el.textContent='Imagem indisponível';this.parentNode.insertBefore(el,this);">
                     <div class="card-body">
                         <h5 class="card-title">Decidindo o Futuro: Uma Jornada Interativa sobre a Inteligência
                             Artificial</h5>
@@ -66,7 +82,8 @@
             <!-- Projeto 3 -->
             <div class="col-md-4">
                 <div class="card">
-                    <img src="img/projeto-3.png" class="card-img-top" alt="Imagem do projeto de biblioteca virtual">
+                    <img src="img/projeto-3.png" class="card-img-top" alt="Imagem do projeto Explorando o Universo"
+                        onerror="this.onerror=null;this.style.display='none';var el=document.createElement('div');el.className='img-error-fallback card-img-top';el.textContent='Imagem indisponível';this.parentNode.insertBefore(el,this);">
                     <div class="card-body">
                         <h5 class="card-title">Explorando o Universo: Uma Aventura Interativa em Astronomia com Scratch
                         </h5>
@@ -111,11 +128,12 @@
                         experiência da pessoa usuária. A escolha da tipografia e do esquema de cores contribui para
                         a atmosfera acolhedora do site, incentivando a exploração da coleção de livros.</p>
                     <img src="img/projeto-1.png" class="img-fluid w-100"
-                        alt="Imagem representativa do projeto de uma biblioteca online">
+                        alt="Imagem representativa do projeto Minha Biblioteca"
+                        onerror="this.onerror=null;this.style.display='none';var el=document.createElement('div');el.className='img-error-fallback w-100';el.textContent='Imagem indisponível';this.parentNode.insertBefore(el,this);">
                 </div>
                 <div class="modal-footer">
-                    <a href="https://femascheti.github.io/minhas-leituras/">Ver projeto ao vivo</a>
-                    <a href="https://github.com/femascheti/minhas-leituras">Ver código do projeto</a>
+                    <a href="https://femascheti.github.io/minhas-leituras/" target="_blank" rel="noopener noreferrer">Ver projeto ao vivo</a>
+                    <a href="https://github.com/femascheti/minhas-leituras" target="_blank" rel="noopener noreferrer">Ver código do projeto</a>
                 </div>
             </div>
         </div>
@@ -156,12 +174,13 @@
                         tecnologia em nossas vidas.
                     </p>
                     <img src="img/projeto-2.png" class="img-fluid w-100"
-                        alt="Imagem representativa do projeto de uma biblioteca online">
+                        alt="Imagem representativa do projeto Decidindo o Futuro"
+                        onerror="this.onerror=null;this.style.display='none';var el=document.createElement('div');el.className='img-error-fallback w-100';el.textContent='Imagem indisponível';this.parentNode.insertBefore(el,this);">
                 </div>
                 <div class="modal-footer">
-                    <a href="https://femascheti.github.io/tecnicas-computacionais-refletindo-sobre-ia/">Ver projeto ao
+                    <a href="https://femascheti.github.io/tecnicas-computacionais-refletindo-sobre-ia/" target="_blank" rel="noopener noreferrer">Ver projeto ao
                         vivo</a>
-                    <a href="https://github.com/femascheti/tecnicas-computacionais-refletindo-sobre-ia">Ver código do
+                    <a href="https://github.com/femascheti/tecnicas-computacionais-refletindo-sobre-ia" target="_blank" rel="noopener noreferrer">Ver código do
                         projeto</a>
                 </div>
             </div>
@@ -196,10 +215,11 @@
                         interativa. O uso de cenários, movimentos, e diálogos dinâmicos ajuda a criar uma
                         experiência de aprendizado mais rica e memorável, encorajando os usuários a explorar e
                         interagir com o conteúdo de maneira ativa, em vez de passivamente.</p>
-                    <img src="img/projeto-3.png" alt="Projeto 3" class="img-fluid w-100">
+                    <img src="img/projeto-3.png" alt="Imagem representativa do projeto Explorando o Universo" class="img-fluid w-100"
+                        onerror="this.onerror=null;this.style.display='none';var el=document.createElement('div');el.className='img-error-fallback w-100';el.textContent='Imagem indisponível';this.parentNode.insertBefore(el,this);">
                 </div>
                 <div class="modal-footer">
-                    <a href="https://scratch.mit.edu/projects/951732825/">Ver projeto ao vivo</a>
+                    <a href="https://scratch.mit.edu/projects/951732825/" target="_blank" rel="noopener noreferrer">Ver projeto ao vivo</a>
                 </div>
             </div>
         </div>
@@ -208,12 +228,41 @@
         <h2>Entre em contato</h2>
         <div>
             <i class="bi bi-github"></i>
-            <a href="https://github.com/femascheti">GitHub</a>
+            <a href="https://github.com/femascheti" target="_blank" rel="noopener noreferrer">GitHub</a>
         </div>
         <p class="my-5 text-center">© Copyright 2024. Produzido por Fernanda Mascheti</p>
     </footer>
 
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <noscript>
+        <style>
+            .modal { display: none !important; }
+            [data-bs-toggle="modal"] { display: none !important; }
+        </style>
+        <div class="container text-center py-3" style="background-color:#fff3cd; color:#856404; border-radius:4px; margin-top:1rem;">
+            <p>Este site funciona melhor com JavaScript ativado. Ative o JavaScript no seu navegador para ver os detalhes dos projetos.</p>
+        </div>
+    </noscript>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"
+        onerror="console.error('Failed to load Bootstrap JS from CDN.');"></script>
+    <script>
+        window.addEventListener('error', function (event) {
+            if (event.target && event.target.tagName === 'LINK') {
+                console.error('Failed to load stylesheet:', event.target.href);
+            }
+        }, true);
+
+        document.addEventListener('DOMContentLoaded', function () {
+            if (typeof bootstrap === 'undefined') {
+                console.error('Bootstrap JS is not available. Modal functionality will not work.');
+                var modalButtons = document.querySelectorAll('[data-bs-toggle="modal"]');
+                modalButtons.forEach(function (btn) {
+                    btn.setAttribute('disabled', 'true');
+                    btn.setAttribute('title', 'Recurso temporariamente indisponível');
+                });
+            }
+        });
+    </script>
 </body>
 
 </html>

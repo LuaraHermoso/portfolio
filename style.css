@@ -1,5 +1,7 @@
 @import url('https://fonts.googleapis.com/css2?family=Chakra+Petch:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&display=swap');
 
+/* Fallback font stack ensures text remains visible if Google Fonts CDN fails */
+
 :root {
     --cor-principal: #6E859F;
     --cor-secundaria: #284260;
@@ -7,7 +9,7 @@
 }
 
 body {
-    font-family: 'Chakra Petch', sans-serif;
+    font-family: 'Chakra Petch', 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
     color: var(--cor-principal);
 }
 
