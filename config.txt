@@ -1,0 +1,2 @@
+Este é o arquivo de configuração.
+Usado para demonstrar o tratamento de erros com arquivos no Exercício 4.
